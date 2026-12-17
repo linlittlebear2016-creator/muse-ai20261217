@@ -1,0 +1,108 @@
+{
+  "as_of": "2026-12-16",
+  "notice": "公開摘要只含彙總績效，不含策略參數、逐筆交易或進出場明細。模擬回測不代表未來獲利。",
+  "00631L": {
+    "periods": [
+      {
+        "label": "半年",
+        "total_return_pct": 18.93
+      },
+      {
+        "label": "1年",
+        "total_return_pct": 249.72
+      },
+      {
+        "label": "1.5年",
+        "total_return_pct": 415.8,
+        "trades": 14,
+        "win_rate_pct": 71.4,
+        "max_drawdown_pct": -12.9
+      }
+    ],
+    "caveat": "槓桿ETF大多頭、全倉滾倉複利口徑；半年窗曾為負。",
+    "trade_statistics": {
+      "trade_count": 14,
+      "wins": 10,
+      "losses": 4,
+      "win_rate_pct": 71.4,
+      "average_win_pct": 19.68,
+      "average_loss_pct": -3.16,
+      "average_win_loss_ratio": 6.23,
+      "profit_factor": 15.58,
+      "max_consecutive_losses": 3,
+      "definition": "平均盈虧比為平均獲利除以平均虧損絕對值；獲利因子為總獲利除以總虧損絕對值。最大連虧含期末強制平倉1輪。"
+    },
+    "annual_returns": [
+      {
+        "year": 2025,
+        "complete_year": false,
+        "period": "2025-06-16至2025-12-31",
+        "return_pct": 53.87
+      },
+      {
+        "year": 2026,
+        "complete_year": false,
+        "period": "2026-01-01至2026-12-15",
+        "return_pct": 235.22,
+        "note": "曆年權益切分，含未平倉。"
+      }
+    ],
+    "max_drawdown_period": {
+      "peak_date": "2025-11-04",
+      "trough_date": "2025-11-19",
+      "drawdown_pct": -12.92,
+      "peak_to_trough_days": 15,
+      "recovery_date": "2025-12-08",
+      "underwater_days": 34
+    }
+  },
+  "TXO": {
+    "periods": [
+      {
+        "label": "近2年",
+        "total_return_pct": 13.5,
+        "monthly_return_pct": 0.59,
+        "win_rate_pct": 83,
+        "max_drawdown_pct": -2.9
+      }
+    ],
+    "caveat": "結算價口徑偏樂觀，多頭與高IV順風期。",
+    "annual_returns": [
+      {
+        "year": 2025,
+        "complete_year": true,
+        "rounds": 12,
+        "return_pct_of_initial_capital": 3.96,
+        "winning_rounds": 9
+      },
+      {
+        "year": 2026,
+        "complete_year": false,
+        "rounds": 11,
+        "return_pct_of_initial_capital": 9.56,
+        "return_pct_of_year_beginning_equity": 9.19,
+        "winning_rounds": 10,
+        "note": "缺2026-08到期月份輪次，回測截至2026-12-15。"
+      }
+    ],
+    "max_drawdown_period": {
+      "peak_expiry_month": "2026-10",
+      "trough_expiry_month": "2026-11",
+      "duration_monthly_rounds": 1,
+      "drawdown_pct_of_initial_capital": -2.86,
+      "drawdown_pct_from_peak_equity": -2.47
+    },
+    "trade_statistics": {
+      "combined_monthly_rounds": 23,
+      "wins": 19,
+      "losses": 4,
+      "win_rate_pct": 82.6,
+      "profit_factor": 5.19,
+      "average_win_twd": 8809,
+      "average_loss_twd": -8060,
+      "average_win_loss_ratio": 1.09,
+      "max_consecutive_losses": 1,
+      "definition": "同一到期月份兩策略合併為一輪；盈虧比為總獲利除以總虧損絕對值。"
+    }
+  }
+}
