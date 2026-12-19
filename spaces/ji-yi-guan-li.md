@@ -1,6 +1,6 @@
-# 記憶管理（規格）
+# 記憶瘦身-不降智（規格）
 
-管理 Muse 的記憶：核心記憶是隨身筆記本（每句話先翻，目標 ≤15,000 bytes），主題檔是檔案櫃（細節放那裡、需要再翻）。資料從空白開始，不含任何個人資料。
+管理 Muse 的記憶：核心記憶是隨身筆記本（每句話先翻，目標 ≤15,000 bytes），主題檔是檔案櫃（細節放那裡、需要再翻）。核心瘦身增加 Muse 處理速度，鐵則不搬走、不降智。資料從空白開始，不含任何個人資料。
 
 ## 畫面
 - 最上方「前往 Threads 聯繫作者 @lsegogogo ↗」按鈕，連 https://www.threads.com/@lsegogogo。
@@ -9,6 +9,8 @@
 - 健檢七步驟：1 量核心與主題檔大小算水位；2 找膨脹條目；3 細節搬主題檔、核心只留摘要＋出處；4 已結束事項封存 archive；5 鐵則不搬（偏好、交易鐵則、進行中事項留核心）；6 搬完重新量測驗證零遺失；7 回報搬前→搬後數字並同步本空間。
 - 「一鍵恢復健康」按鈕：點按派工助理執行上述瘦身流程，執行中顯示狀態、防重複點；派工失敗記錄請求時間並提供一鍵複製完整指令，不假裝已執行。水位 ≤85% 不亂搬，只驗證。
 - 分類主題檔清單：各主題檔 bytes 與合計，量測日期同步更新。
+- 存儲空間區：使用率大字＋進度條＋已用／總容量／剩餘＋量測日期，≥85% 變色警示；數字由助理量測同步，明示量測日期不假裝即時。
+- 上下文占用區：占用百分比大字＋進度條，60% 提醒準備交接、75% 自動開新同名對話交接的刻度，已用／總量 tokens、量測時間明示，狀態依區間變色；交接規則：說「測一下」查真實占用不用估、60% 提醒、75% 自動開新同名對話送交接備忘錄（只帶任務、進度、偏好、踩過的坑）再叫使用者切過去、舊對話不刪。未同步保留最後量測，不假裝即時。
 - 未決點子清單：勾選保留／丟棄（丟棄二次確認、可復原）、可新增改字、持久保存。
 
 ## 記憶系統規則（助理照做）
@@ -19,5 +21,5 @@
 - 每月 1 號整理報告：核心大小、建議升級／降級、衝突、挖出未決點子、索引更新建議，先給使用者核准才套用；同步本空間數字，同時讀空間點子清單與 topics/ideas.md。
 
 ## Actions
-- updateSizes：同步量測日期與各檔 bytes（key 用 core、spaces、trading、spaces-repo、index、travel、ideas、life-accounts、tools-github、archive；收到 topics/xxx.md、INDEX.md、MEMORY.md 等別名自動對應標準 key 並清重複列）。
+- updateSizes：同步量測日期與各檔 bytes（key 用 core、spaces、trading、spaces-repo、index、travel、ideas、life-accounts、tools-github、archive；收到 topics/xxx.md、INDEX.md、MEMORY.md 等別名自動對應標準 key 並清重複列）；另可同步存儲空間（storagePercent、storageUsedGB、storageTotalGB、storageFreeGB）與上下文占用（contextPercent、contextUsedTokens、contextTotalTokens、contextMeasuredAt；只帶已用＋總量自動算百分比）。
 - listIdeas：唯讀列未決點子與勾選狀態。

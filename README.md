@@ -23,7 +23,7 @@
 | 00631L 00663L 全自動模擬交易 | `spaces/00631l-00663l-quan-zi-dong-mo-ni-jiao-yi.md` |
 | 玄學指標測試台股 | `spaces/xuan-xue-zhi-biao-ce-shi-tai-gu.md` |
 | 主空間（索引所有副空間） | `spaces/zhu-kong-jian.md` |
-| 記憶管理 | `spaces/ji-yi-guan-li.md` |
+| 記憶瘦身-不降智 | `spaces/ji-yi-guan-li.md` |
 | 程式管理 | `spaces/cheng-shi-guan-li.md` |
 
 ## 一次安裝（最簡單，貼一段就好）
